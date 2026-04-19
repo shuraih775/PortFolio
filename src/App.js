@@ -6,6 +6,7 @@ import Skills from './components/skills';
 import Projects from './components/projects';
 import Contact from './components/contact';
 import Education from './components/education';
+import Experience from './components/experience';
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <main className="pt-20 dark:bg-gray-800">
         <About />
         <Skills />
+        <Experience />
         <Projects />
         <Education />
         <Contact />

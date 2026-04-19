@@ -4,6 +4,24 @@ import { FaExternalLinkAlt } from 'react-icons/fa';
 
 const projects = [
   {
+    title: 'LFQueue (Lock-Free Queue)',
+    description: 'A bounded SPSC lock-free queue using atomic operations with acquire-release semantics, achieving ~260M ops/sec throughput with optimized cache locality.',
+    link: 'https://github.com/shuraih775/LFQueue',
+    technologies: ['C++', 'Atomics', 'Concurrency'],
+  },
+  {
+    title: 'Memory Allocator',
+    description: 'A custom memory allocator with free lists / pool-style allocation, focusing on allocation latency, fragmentation, and cache locality. Benchmarked against malloc under different workloads.',
+    link: 'https://github.com/shuraih775/pool-memalloc',
+    technologies: ['C++', 'Memory Management', 'Systems'],
+  },
+  {
+    title: 'BriskNet',
+    description: 'Implemented UDP handling in userspace to reduce syscall overhead, exploring batching, zero-copy buffers, and latency tradeoffs compared to kernel networking.',
+    link: 'https://github.com/shuraih775/brisknet',
+    technologies: ['C', 'Networking', 'Linux'],
+  },
+  {
     title: 'Reverie Facade',
     description: 'Launched an AI-powered app for managing maladaptive daydreaming with features for day planning, emotional trigger analysis, and personalized tips to boost productivity and well-being.',
     link: 'https://github.com/shuraih775/The-ReverieFacade-App',
@@ -11,9 +29,15 @@ const projects = [
   },
   {
     title: 'StudyCollab',
-    description: 'Built a real-time study collaboration platform with WebSocket-based messaging, secure file sharing via MinIO, and containerized microservices.',
+    description: 'Real-time study collaboration system with WebSockets, persistent storage, and observability using OpenTelemetry and Prometheus.',
     link: 'https://github.com/shuraih775/Study-Colab',
-    technologies: ['Go', 'Spring Boot', 'PostgreSQL', 'MinIO', 'Docker', 'Next.js'],
+    technologies: ['Go', 'PostgreSQL', 'Docker', 'Observability', 'MinIO', 'Docker', 'Next.js'],
+  },
+  {
+    title: 'Kasparro',
+    description: 'Fault-tolerant data ingestion system with idempotent processing and checkpoint-based recovery for reliability.',
+    link: 'https://github.com/shuraih775/kasparro-backend-Mohammed-Shuraih-Shaikh',
+    technologies: ['Python', 'PostgreSQL', 'Async Systems'],
   },
   {
     title: 'Cypher',
@@ -39,8 +63,8 @@ const projects = [
     link: 'https://github.com/shuraih775/Fast-Style-Transfer',
     technologies: ['Python', 'TensorFlow', 'Deep Learning'],
   },
-  
-  
+
+
 ];
 
 const Projects = () => {
@@ -69,13 +93,13 @@ const Projects = () => {
             </div>
             {
               project.link && <a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-500 font-medium"
-            >
-              View Project <FaExternalLinkAlt className="ml-2" />
-            </a>
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-500 font-medium"
+              >
+                View Project <FaExternalLinkAlt className="ml-2" />
+              </a>
             }
           </motion.div>
         ))}

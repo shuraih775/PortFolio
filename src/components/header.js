@@ -22,9 +22,8 @@ const Header = () => {
 
       {/* Navigation */}
       <nav
-        className={`${
-          menuOpen ? 'flex' : 'hidden'
-        } lg:flex flex-col lg:flex-row lg:items-center space-y-4 lg:space-y-0 lg:space-x-6 absolute lg:relative top-full left-0 w-full lg:w-auto bg-white dark:bg-gray-900 py-6 lg:py-0 shadow-md lg:shadow-none`}
+        className={`${menuOpen ? 'flex' : 'hidden'
+          } lg:flex flex-col lg:flex-row lg:items-center space-y-4 lg:space-y-0 lg:space-x-6 absolute lg:relative top-full left-0 w-full lg:w-auto bg-transparent py-6 lg:py-0 shadow-md lg:shadow-none`}
       >
         {['about', 'skills', 'projects', 'education', 'contact'].map((section) => (
           <Link
